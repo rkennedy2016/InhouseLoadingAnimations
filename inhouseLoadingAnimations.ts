@@ -490,14 +490,14 @@ namespace LoadingAnimations {
                 // animation stuff here
 
                 if (this._smth_changed) {
-                    bar.image.fill(13);
+                    bar.image.fill(8);
                     bar.image.drawRect(0, 0, bar_width, bar_height, 1);
                     bar.image.fillRect(
                         2, 
                         2,
                         this.scale(this._current, this._minimum, this._maximum, 0, inner_width), 
                         inner_height,
-                        1
+                        7
                     );
                     this._smth_changed = false;
                 }
