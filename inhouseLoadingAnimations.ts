@@ -232,16 +232,16 @@ namespace LoadingAnimations {
                 fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
                 fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
                 fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
-                ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff5555ff5555f
-                ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff5555ff5555f
-                ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff55ff55fff
-                ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff55ff55fff
-                ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff5555555555f
-                ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff5555555555f
-                ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff55ff55ff55f
-                ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff55ff55ff55f
-                ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff555555fff
-                ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff555555fff
+                ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff3333ff3333f
+                ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff3333ff3333f
+                ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff33ff33fff
+                ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff33ff33fff
+                ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff3333333333f
+                ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff3333333333f
+                ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff33ff33ff33f
+                ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff33ff33ff33f
+                ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff333333fff
+                ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff333333fff
                 fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
                 fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
                 fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
@@ -255,10 +255,10 @@ namespace LoadingAnimations {
             while (logo.y > scene.screenHeight() / 2) { pause(0); }
             logo.vy = 0; logo.y = scene.screenHeight() / 2;
 
-            pause(500);
+            pause(300);
 
             text.setFlag(SpriteFlag.Invisible, false);
-            logo.vx = -150; text.vx = 200;
+            logo.vx = -130; text.vx = 200;
             while (logo.right > text.left) { pause(0); }
             const lastLogoRight: number = logo.right;
             logo.setImage(img`
@@ -267,17 +267,17 @@ namespace LoadingAnimations {
                 fffffffffffffffffff
                 fffffffffffffffffff
                 fffffffffffffffffff
-                ffff5555ff5555fffff
-                ffff5555ff5555fffff
-                ffffff55ff55fffffff
-                ffffff55ff55fffffff
-                ffff5555555555fffff
-                ffff5555555555fffff
-                ffff55ff55ff55fffff
-                ffff55ff55ff55fffff
-                ff5fff555555fff55ff
-                ff5fff555555fff55ff
-                ff5ffffffffffff55ff
+                ffff3333ff3333fffff
+                ffff3333ff3333fffff
+                ffffff33ff33fffffff
+                ffffff33ff33fffffff
+                ffff3333333333fffff
+                ffff3333333333fffff
+                ffff33ff33ff33fffff
+                ffff33ff33ff33fffff
+                ffffff333333fffffff
+                ffffff333333fffffff
+                fffffffffffffffffff
                 fffffffffffffffffff
                 fffffffffffffffffff
                 fffffffffffffffffff
@@ -490,7 +490,7 @@ namespace LoadingAnimations {
                 // animation stuff here
 
                 if (this._smth_changed) {
-                    bar.image.fill(15);
+                    bar.image.fill(13);
                     bar.image.drawRect(0, 0, bar_width, bar_height, 1);
                     bar.image.fillRect(
                         2, 
@@ -629,7 +629,7 @@ namespace LoadingAnimations {
      */
     //% block="get loading %option"
     //% group="Loading"
-    //% weight=50
+    //% weight=30
     export function get_loading_value(option: LoadingValue): number {
         if (!_loading) {
             return 0;
