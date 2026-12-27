@@ -223,30 +223,31 @@ namespace LoadingAnimations {
             `, SpriteKind.InhouseLoadingAnimation));
             text.right = scene.screenWidth() / 2; text.y = scene.screenHeight() / 2;
             text.setFlag(SpriteFlag.Invisible, true);
-            text.image.print("A game by", 0, 0, 1);
-            text.image.print("Cyrus Yiu", 0, 10, 1);
+            text.image.print("A project by", 0, 0, 1);
+            text.image.print("RowanK", 0, 10, 1);
 
             const logo: Sprite = this.optimize_sprite(sprites.create(img`
                 fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
                 fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
                 fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
                 fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
-                fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff555fff555fff
-                fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff555fff555fff
-                fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff555fff555fff
-                fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff555fff555fff
-                fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff555fff555fff
-                fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff555fff555fff
-                fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff555fff555fff
-                fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff555fff555fff
-                fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff555fff555fff
-                ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff555555fff555555
-                ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff555555fff555555
-                ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff555555fff555555
+                fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+                ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff5555ff5555f
+                ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff5555ff5555f
+                ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff55ff55fff
+                ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff55ff55fff
+                ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff5555555555f
+                ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff5555555555f
+                ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff55ff55ff55f
+                ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff55ff55ff55f
+                ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff555555fff
+                ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff555555fff
                 fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
                 fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
                 fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
                 fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+                fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+
             `, SpriteKind.InhouseLoadingAnimation));
             logo.right = scene.screenWidth() / 2 + (17 / 2); logo.top = scene.screenHeight();
 
@@ -265,18 +266,18 @@ namespace LoadingAnimations {
                 fffffffffffffffffff
                 fffffffffffffffffff
                 fffffffffffffffffff
-                fffff555fff555fffff
-                fffff555fff555fffff
-                fffff555fff555fffff
-                fffff555fff555fffff
-                fffff555fff555fffff
-                fffff555fff555fffff
-                fffff555fff555fffff
-                fffff555fff555fffff
-                fffff555fff555fffff
-                ff555555fff555555ff
-                ff555555fff555555ff
-                ff555555fff555555ff
+                fffffffffffffffffff
+                ffff5555ff5555fffff
+                ffff5555ff5555fffff
+                ffffff55ff55fffffff
+                ffffff55ff55fffffff
+                ffff5555555555fffff
+                ffff5555555555fffff
+                ffff55ff55ff55fffff
+                ffff55ff55ff55fffff
+                ff5fff555555fff55ff
+                ff5fff555555fff55ff
+                ff5ffffffffffff55ff
                 fffffffffffffffffff
                 fffffffffffffffffff
                 fffffffffffffffffff
